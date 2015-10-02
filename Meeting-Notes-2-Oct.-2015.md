@@ -11,5 +11,5 @@
 
 ## TODO's:
 
-* Privacy of maps uploaded. We had talked about making a map you upload private/public - did that option get added.
+* Privacy of maps uploaded. We had talked about making a map you upload private/public - **did that option get added?**
 * Moving forward: getting Berkeley server working, major issues before making public.
